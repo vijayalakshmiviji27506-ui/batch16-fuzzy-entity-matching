@@ -5,3 +5,5 @@ output/*.csv
 __pycache__/
 *.pyc
 *.db
+
+# Local settings, logs and outputs are not committed
